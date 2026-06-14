@@ -1,0 +1,11 @@
+{
+    "type": "minecraft:the_nether", 
+    "generator": {
+        "type": "noise",
+        "biome_source": {
+            "type": "fixed",
+            "biome": "custom_dimension_test:red_reality"
+        },
+        "settings": "custom_dimension_test:settings"
+    }
+}

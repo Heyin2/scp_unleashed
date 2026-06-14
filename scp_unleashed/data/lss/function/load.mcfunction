@@ -1,0 +1,1 @@
+say ze bluetoof device iz connected

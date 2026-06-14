@@ -1,0 +1,1 @@
+give @p blast_furnace[custom_name="LSS Control Panel",enchantment_glint_override=true]
